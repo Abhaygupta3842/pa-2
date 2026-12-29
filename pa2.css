@@ -1,0 +1,13 @@
+body { background:#9DC0EE; font: 14px Arial; }
+.box { width: 520px; margin: auto; background: white; border: 2px solid rgb(53, 53, 119); }
+h2 { background: rgb(53, 53, 119); color: white; margin: 0; padding: 10px; }
+p { margin: 10px; }
+.card { margin: 12px; padding: 12px; background: #f8fafc; border: 1px solid gray; }
+h3 { color: rgb(53, 53, 119); margin-top: 0; }
+label { display: inline-block; width: 135px; font-weight: bold; }
+input, select, textarea { width: 260px; padding: 4px; margin-bottom: 8px; }
+input[type="radio"] { width: auto; }
+.btns { text-align: center; }
+button { width: 80px; height: 28px; color: white; border: 0; }
+.sub { background: rgb(53, 53, 119); }
+.res { background: gray; }
